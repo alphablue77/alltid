@@ -1,0 +1,20 @@
+# Alltid Svar (alltid.ai)
+
+> Alltid Svar ar en svensk AI-telefonsvarare och AI-receptionist for hantverkare, fastighetsbolag och servicebranschen. Tjansten besvarar varje kundsamtal pa svenska, dygnet runt alla dagar, bokar tider direkt i kundens kalender, tar emot felanmalningar och skickar en sammanfattning till foretagaren direkt efter varje samtal.
+
+## Om tjansten
+
+- Malgrupp: svenska smaforetag inom hantverk (VVS, el, bygg, snickeri, mal, glas, las), fastighetsbolag, BRF och forvaltning, samt servicebranschen (frisorer, salonger, bilverkstader, veterinarer, stadfirmor, maklare).
+- Funktioner: besvarar inkommande samtal pa naturlig svenska, tidsbokning i kalender, felanmalan med strukturerade arenden, eskalering till manniska vid akuta arenden, sammanfattning via sms eller mejl efter varje samtal.
+- Uppstart: live inom 48 timmar. Kunden godkanner rost och manus innan lansering.
+- EU AI Act: alla assistenter levereras med horbar AI-information i borjan av varje samtal, mojlighet till eskalering till manniska och loggning, i linje med artikel 50 i EU:s AI-forordning som galler fran 2 augusti 2026.
+- Grundare: David, med bakgrund inom B2B SaaS-forsaljning sedan 2017, bland annat pa Infobric inom byggbranschens digitala losningar.
+- Kontakt och demo: david@alltid.ai eller boka 15 minuter via hemsidan, tillgangliga tider alla dagar 08:00 till 17:00.
+
+## Viktiga sidor
+
+- Startsida: https://alltid.ai/
+- Artiklar: https://alltid.ai/blogg
+- EU:s AI-regler for AI-telefoni: https://alltid.ai/blogg/eu-ai-act-ai-telefonsvarare
+- Vad kostar en AI-telefonsvarare: https://alltid.ai/blogg/vad-kostar-ai-telefonsvarare
+- Missade samtal for hantverkare: https://alltid.ai/blogg/missade-samtal-hantverkare
